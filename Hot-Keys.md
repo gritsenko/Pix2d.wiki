@@ -1,45 +1,47 @@
-Edit.Clipboard.Copy : Ctrl+C
-Edit.Clipboard.TryPaste : Ctrl+V
-Edit.Clipboard.Cut : Ctrl+X
-Global.SwitchToFullMode : F12
-Edit.Undo : Ctrl+Z
-Edit.Redo : Ctrl+Y
-Tools.ActivateBrushTool : B
-Tools.ActivateEraserTool : E
-Tools.ActivateFillTool : F
-Tools.ActivatePixelSelectTool : M
-Tools.ActivateShapeTool : S
-Tools.ShapeTool.Line : L
-Tools.ShapeTool.Rectangle : R
-Tools.ShapeTool.Triangle : T
-Edit.DuplicateSelection : Ctrl+D
-Edit.MoveLeft : Left
-Edit.MoveRight : Right
-Edit.MovUp : Up
-Edit.MoveDown : Down
-Edit.Hide : Ctrl+H
-Edit.Group : Ctrl+G
-Edit.Import : Ctrl+I
-Edit.Arrange.SendBackward : Ctrl+OEM4
-Edit.Arrange.BringForward : Ctrl+OEM6
-Export.ExportSelectionToTypescript : Ctrl+E
-Export.ExportAssets : Ctrl+Shift+E
-Project.Publish : Ctrl+Shift+B
-Project.Run : F5
-File.SaveAsync : Ctrl+S
-File.SaveToFolder : Ctrl+Shift+S
-File.Open : Ctrl+O
-File.OpenFolder : Ctrl+Shift+O
-View.ZoomIn : OEMPlus
-View.ZoomOut : OEMMinus
-View.ZoomAll : N0
-View.Snapping.ToggleGrid : Ctrl+OEMPeriod
-Sprite.ReplaceSourceImage : Ctrl+R
-Sprite.ReplaceSourceImageFromClipboard : Ctrl+Shift+V
-Sprite.Edit.CopyPixels : Ctrl+C
-Sprite.Edit.CopyMerged : Ctrl+Shift+C
-Sprite.Edit.CutPixels : Ctrl+X
-Sprite.Edit.TryPaste : Ctrl+V
-Sprite.Edit.Clear : Delete
-Sprite.Edit.SendLayerBackward : Ctrl+OEM4
-Sprite.Edit.BringLayerForward : Ctrl+OEM6
+# Hot Keys
+
+* Edit.Clipboard.Copy : Ctrl+C
+* Edit.Clipboard.TryPaste : Ctrl+V
+* Edit.Clipboard.Cut : Ctrl+X
+* Global.SwitchToFullMode : F12
+* Edit.Undo : Ctrl+Z
+* Edit.Redo : Ctrl+Y
+* Tools.ActivateBrushTool : B
+* Tools.ActivateEraserTool : E
+* Tools.ActivateFillTool : F
+* Tools.ActivatePixelSelectTool : M
+* Tools.ActivateShapeTool : S
+* Tools.ShapeTool.Line : L
+* Tools.ShapeTool.Rectangle : R
+* Tools.ShapeTool.Triangle : T
+* Edit.DuplicateSelection : Ctrl+D
+* Edit.MoveLeft : Left
+* Edit.MoveRight : Right
+* Edit.MovUp : Up
+* Edit.MoveDown : Down
+* Edit.Hide : Ctrl+H
+* Edit.Group : Ctrl+G
+* Edit.Import : Ctrl+I
+* Edit.Arrange.SendBackward : Ctrl+OEM4
+* Edit.Arrange.BringForward : Ctrl+OEM6
+* Export.ExportSelectionToTypescript : Ctrl+E
+* Export.ExportAssets : Ctrl+Shift+E
+* Project.Publish : Ctrl+Shift+B
+* Project.Run : F5
+* File.SaveAsync : Ctrl+S
+* File.SaveToFolder : Ctrl+Shift+S
+* File.Open : Ctrl+O
+* File.OpenFolder : Ctrl+Shift+O
+* View.ZoomIn : OEMPlus
+* View.ZoomOut : OEMMinus
+* View.ZoomAll : N0
+* View.Snapping.ToggleGrid : Ctrl+OEMPeriod
+* Sprite.ReplaceSourceImage : Ctrl+R
+* Sprite.ReplaceSourceImageFromClipboard : Ctrl+Shift+V
+* Sprite.Edit.CopyPixels : Ctrl+C
+* Sprite.Edit.CopyMerged : Ctrl+Shift+C
+* Sprite.Edit.CutPixels : Ctrl+X
+* Sprite.Edit.TryPaste : Ctrl+V
+* Sprite.Edit.Clear : Delete
+* Sprite.Edit.SendLayerBackward : Ctrl+OEM4
+* Sprite.Edit.BringLayerForward : Ctrl+OEM6
